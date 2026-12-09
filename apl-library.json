@@ -1,20 +1,20 @@
 {
-  "name": "gazetteer_matcher",
-  "package": "gazetteer-matcher",
-  "version": "1.0.0",
-  "title": "مكتبة gazetteer_matcher — مكتبة gazetteer_matcher للغة APL للغة APL",
-  "description": "مكتبة gazetteer_matcher للغة APL. كلمات عربية للغة APL تلف حزمة gazetteer_matcher.",
-  "entry": "gazetteer_matcher_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gazetteer-matcher"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gazetteer_matcher"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gazetteer_matcher"
+ "name": "gazetteer_matcher",
+ "package": "gazetteer-matcher",
+ "version": "1.0.0",
+ "title": "مكتبة gazetteer_matcher للغة APL",
+ "description": "مكتبة gazetteer_matcher للغة APL. كلمات عربية للغة APL تلف حزمة gazetteer_matcher.",
+ "entry": "gazetteer_matcher_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gazetteer-matcher"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gazetteer_matcher"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gazetteer_matcher"
 }
